@@ -16,5 +16,11 @@ namespace Clinic.WindowsForms
         {
             InitializeComponent();
         }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+            var doctorsForm = new DoctorsForm();
+            doctorsForm.Show();
+        }
     }
 }
