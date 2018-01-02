@@ -18,6 +18,18 @@ namespace Clinic.WindowsForms
         {
             InitializeComponent();
 
+            ReloadData();
+        }
+
+        private void OnAddButtonClicked(object sender, EventArgs e)
+        {
+            var editDoctorForm = new EditDoctorForm();
+            editDoctorForm.ShowDialog();
+            ReloadData();
+        }
+
+        private void ReloadData()
+        {
             var repository = new Repository<Doctor>();
             var doctors = repository.GetAll();
             doctorsGridView.DataSource = doctors;
