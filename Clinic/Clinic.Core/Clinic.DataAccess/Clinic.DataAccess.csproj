@@ -65,6 +65,10 @@
       <Project>{35ab0e3d-a0c1-42d9-b184-511d8f705130}</Project>
       <Name>Clinic.Core</Name>
     </ProjectReference>
+    <ProjectReference Include="..\Clinic.Reports\Clinic.Reports.csproj">
+      <Project>{3cbbc63b-170a-467b-b66c-2b68cef8cdb5}</Project>
+      <Name>Clinic.Reports</Name>
+    </ProjectReference>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
   <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
