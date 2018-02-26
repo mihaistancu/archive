@@ -58,6 +58,7 @@
       <DependentUpon>CertificateDetails.cs</DependentUpon>
     </Compile>
     <Compile Include="Generator.cs" />
+    <Compile Include="KeyRepository.cs" />
     <Compile Include="RevocationEndpoint.cs">
       <SubType>UserControl</SubType>
     </Compile>
