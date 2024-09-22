@@ -8,7 +8,6 @@ public class CreateBookingModel : PageModel
 {
     private readonly ILogger<IndexModel> _logger;
     private readonly IBookingsRepo _bookingsRepo;
-    public string UserId { get; set; }
 
     [BindProperty]
     public Booking Booking { get; set; }
@@ -25,7 +24,6 @@ public class CreateBookingModel : PageModel
 
     public void OnGet()
     {
-        UserId = CurrentUser.From(Request);
     }
 
     public void OnPost() {
