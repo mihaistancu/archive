@@ -25,7 +25,7 @@ public class BookingsModel : PageModel
            Bookings = _bookingsRepo.getAll();
         }
         catch (Exception ex) {
-            
+            _logger.LogError(ex.Message);
         }
     }
 }
