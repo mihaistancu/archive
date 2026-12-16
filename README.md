@@ -23,7 +23,6 @@ Original repositories:
 - `QuantumSimulator`
 - `Simulator`
 - `skippable-input-stream`
-- `T4`
 - `til`
 - `Watermarks`
 - `win32-crypto`
@@ -32,3 +31,6 @@ Original repositories:
 - `littleimprovschool`
 
 `integrame` was intentionally left separate as the newest repository.
+
+`T4` is not included yet: GitHub Push Protection detected a secret in its
+history and blocked the import. The source repository remains unchanged.
