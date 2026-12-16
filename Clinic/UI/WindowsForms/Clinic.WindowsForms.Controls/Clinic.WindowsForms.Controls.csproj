@@ -1,0 +1,162 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="14.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{D721FD13-3B93-4DB7-9308-24488F9209A0}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Clinic.WindowsForms.Controls</RootNamespace>
+    <AssemblyName>Clinic.WindowsForms.Controls</AssemblyName>
+    <TargetFrameworkVersion>v4.5.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="ComboBoxes\ClinicDataComboBox.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ComboBoxes\ClinicDataComboBox.Designer.cs">
+      <DependentUpon>ClinicDataComboBox.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DateTimePickers\DatePicker.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="DateTimePickers\DatePicker.Designer.cs">
+      <DependentUpon>DatePicker.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DateTimePickers\DateRange.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="DateTimePickers\DateRange.Designer.cs">
+      <DependentUpon>DateRange.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DateTimePickers\DateTimeFactory.cs" />
+    <Compile Include="DateTimePickers\DateTimePicker.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="DateTimePickers\DateTimePicker.Designer.cs">
+      <DependentUpon>DateTimePicker.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DateTimePickers\DateTimeRange.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="DateTimePickers\DateTimeRange.Designer.cs">
+      <DependentUpon>DateTimeRange.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ComboBoxes\DayOfWeekComboBox.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ComboBoxes\DayOfWeekComboBox.Designer.cs">
+      <DependentUpon>DayOfWeekComboBox.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ComboBoxes\DoctorComboBox.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ComboBoxes\DoctorComboBox.Designer.cs">
+      <DependentUpon>DoctorComboBox.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ComboBoxes\OfficeComboBox.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ComboBoxes\OfficeComboBox.Designer.cs">
+      <DependentUpon>OfficeComboBox.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ComboBoxes\PatientComboBox.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ComboBoxes\PatientComboBox.Designer.cs">
+      <DependentUpon>PatientComboBox.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="DateTimePickers\TimeRange.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="DateTimePickers\TimeRange.Designer.cs">
+      <DependentUpon>TimeRange.cs</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="ComboBoxes\ClinicDataComboBox.resx">
+      <DependentUpon>ClinicDataComboBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DateTimePickers\DatePicker.resx">
+      <DependentUpon>DatePicker.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DateTimePickers\DateRange.resx">
+      <DependentUpon>DateRange.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DateTimePickers\DateTimePicker.resx">
+      <DependentUpon>DateTimePicker.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DateTimePickers\DateTimeRange.resx">
+      <DependentUpon>DateTimeRange.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ComboBoxes\DayOfWeekComboBox.resx">
+      <DependentUpon>DayOfWeekComboBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ComboBoxes\DoctorComboBox.resx">
+      <DependentUpon>DoctorComboBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ComboBoxes\OfficeComboBox.resx">
+      <DependentUpon>OfficeComboBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ComboBoxes\PatientComboBox.resx">
+      <DependentUpon>PatientComboBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DateTimePickers\TimeRange.resx">
+      <DependentUpon>TimeRange.cs</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\Clinic.Data.Persistence.EF\Clinic.Data.Persistence.EF.csproj">
+      <Project>{f4ca7eac-9350-4075-967b-788c721c6ad1}</Project>
+      <Name>Clinic.Data.Persistence.EF</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\..\Clinic.Data\Clinic.Data.csproj">
+      <Project>{35AB0E3D-A0C1-42D9-B184-511D8F705130}</Project>
+      <Name>Clinic.Data</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\..\Clinic.Data.Persistence\Clinic.Data.Persistence.csproj">
+      <Project>{CAA2D445-F099-47DE-A08F-D5F262051EB0}</Project>
+      <Name>Clinic.Data.Persistence</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
