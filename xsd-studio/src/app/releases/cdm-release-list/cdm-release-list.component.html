@@ -1,0 +1,8 @@
+<div *ngFor="let release of releases">
+    {{release.code}}
+    {{release.name}}
+    {{release.description}}
+    {{release.status}}
+    {{release.activationDate}}
+    <button routerLink="/edit-cdm-release/{{release.id}}">Edit</button>
+</div>

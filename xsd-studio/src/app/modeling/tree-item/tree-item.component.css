@@ -1,0 +1,12 @@
+div {
+    margin-left: 24px;
+}
+
+app-tree-item {
+    display: block;
+}
+
+p {
+    margin-left: 6px;
+    display: inline;
+}

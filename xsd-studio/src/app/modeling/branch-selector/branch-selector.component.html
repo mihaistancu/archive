@@ -1,0 +1,4 @@
+branch
+<select [(ngModel)]="selected" (change)="onSelect()">
+    <option *ngFor="let branch of branches" [value]="branch">{{branch}}</option>
+</select>
